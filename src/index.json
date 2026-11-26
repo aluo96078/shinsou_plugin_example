@@ -1,0 +1,209 @@
+{
+  "format": "shinsou-extension-v2",
+  "contractVersion": 2,
+  "contentContract": "extension-content-v2",
+  "contentContractVersion": 2,
+  "repository": {
+    "name": "Shinsou Plugin Example",
+    "source": "index.json"
+  },
+  "systemEvents": {
+    "protocol": "dev.shinsou.system",
+    "minVersion": 1,
+    "maxVersion": 1,
+    "knownPermissions": [
+      "REQUEST_LOGIN_UI",
+      "REQUEST_SOURCE_REFRESH",
+      "REQUEST_LOGOUT",
+      "REPORT_DIAGNOSTIC",
+      "REPORT_USER_MESSAGE",
+      "REQUEST_BROWSER_CHALLENGE"
+    ]
+  },
+  "packages": [
+    {
+      "id": "all.mangadex",
+      "name": "MangaDex",
+      "version": "1.2.4",
+      "versionCode": 7,
+      "lang": "all",
+      "nsfw": true,
+      "contract": "shinsou",
+      "runtime": "legacy-shinsou-adapter-v2",
+      "contentType": "manga",
+      "contentKinds": [
+        "IMAGE_SEQUENCE"
+      ],
+      "scriptUrl": "plugins/all.mangadex.js",
+      "sidecarUrl": "sidecars/all.mangadex.json",
+      "sha256": "3ce24805c23a77cdcac21a712a7e4560f54d17ef554fd79e4b6840ea04331738",
+      "byteSize": 25930,
+      "capabilities": [
+        "CATALOGUE",
+        "LATEST",
+        "BROWSE",
+        "METADATA",
+        "UNITS",
+        "CONTENT",
+        "SEARCH"
+      ],
+      "runtimePermissions": [
+        "EXECUTE_SCRIPT",
+        "NETWORK"
+      ],
+      "requestedHostPermissions": [],
+      "systemEvents": {
+        "protocol": "dev.shinsou.system",
+        "minVersion": 1,
+        "maxVersion": 1,
+        "required": [],
+        "optional": []
+      },
+      "sources": [
+        {
+          "sourceId": "2499283",
+          "legacyLongId": "2499283",
+          "name": "MangaDex",
+          "lang": "all",
+          "baseUrl": "https://mangadex.org",
+          "requestOrigins": [
+            "https://api.mangadex.org",
+            "https://mangadex.org"
+          ],
+          "credentialOrigins": [
+            "https://api.mangadex.org",
+            "https://mangadex.org"
+          ],
+          "contentOrigins": [
+            "https://api.mangadex.org",
+            "https://mangadex.org",
+            "https://uploads.mangadex.org"
+          ],
+          "browserSessionOrigins": [],
+          "contentHostSuffixes": [
+            "mangadex.network"
+          ]
+        }
+      ],
+      "unindexedLegacy": true
+    },
+    {
+      "id": "example.login",
+      "name": "Example Login Source",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "lang": "all",
+      "nsfw": false,
+      "contract": "shinsou",
+      "runtime": "legacy-shinsou-adapter-v2",
+      "contentType": "manga",
+      "contentKinds": [
+        "IMAGE_SEQUENCE"
+      ],
+      "scriptUrl": "plugins/example.login.js",
+      "sidecarUrl": "sidecars/example.login.json",
+      "sha256": "7e5eefb398da316787da7cf538b17611c47353560ddd3b6699a83842027ca3b9",
+      "byteSize": 9910,
+      "capabilities": [
+        "CATALOGUE",
+        "LATEST",
+        "BROWSE",
+        "METADATA",
+        "UNITS",
+        "CONTENT",
+        "SEARCH",
+        "LOGIN"
+      ],
+      "runtimePermissions": [
+        "EXECUTE_SCRIPT",
+        "NETWORK",
+        "COOKIE_STORAGE",
+        "CREDENTIAL_ACCESS"
+      ],
+      "requestedHostPermissions": [],
+      "systemEvents": {
+        "protocol": "dev.shinsou.system",
+        "minVersion": 1,
+        "maxVersion": 1,
+        "required": [],
+        "optional": []
+      },
+      "sources": [
+        {
+          "sourceId": "example.login",
+          "legacyLongId": null,
+          "name": "Example Login Source",
+          "lang": "all",
+          "baseUrl": "https://example.com"
+        }
+      ],
+      "referenceOnly": true,
+      "installable": false
+    },
+    {
+      "id": "example.dual",
+      "name": "小說／漫畫雙平台範例",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "lang": "zh",
+      "nsfw": false,
+      "contract": "shinsou",
+      "runtime": "legacy-shinsou-adapter-v2",
+      "contentType": "both",
+      "contentKinds": [
+        "PLAIN_TEXT",
+        "IMAGE_SEQUENCE"
+      ],
+      "scriptUrl": "plugins/example.dual.js",
+      "sidecarUrl": "sidecars/example.dual.json",
+      "sha256": "cf98ffabc92de87de147f3edc09804ca0447ba7204044377e4e724170e671701",
+      "byteSize": 11436,
+      "capabilities": [
+        "CATALOGUE",
+        "LATEST",
+        "BROWSE",
+        "METADATA",
+        "UNITS",
+        "CONTENT",
+        "SEARCH"
+      ],
+      "runtimePermissions": [
+        "EXECUTE_SCRIPT"
+      ],
+      "requestedHostPermissions": [],
+      "systemEvents": {
+        "protocol": "dev.shinsou.system",
+        "minVersion": 1,
+        "maxVersion": 1,
+        "required": [],
+        "optional": []
+      },
+      "sources": [
+        {
+          "sourceId": "example.dual.novel",
+          "legacyLongId": null,
+          "name": "範例小說",
+          "lang": "zh",
+          "baseUrl": "https://example.invalid/novel",
+          "contentType": "novel",
+          "contentKinds": [
+            "PLAIN_TEXT"
+          ]
+        },
+        {
+          "sourceId": "example.dual.manga",
+          "legacyLongId": null,
+          "name": "範例漫畫",
+          "lang": "zh",
+          "baseUrl": "https://example.invalid/manga",
+          "contentType": "manga",
+          "contentKinds": [
+            "IMAGE_SEQUENCE"
+          ]
+        }
+      ],
+      "referenceOnly": true,
+      "installable": false
+    }
+  ]
+}

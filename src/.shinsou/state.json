@@ -1,0 +1,14 @@
+{
+  "format": "shinsou-plugin-state-v1",
+  "publisherId": "sha256:o-kWmdLK5JsPBIkzNB0FNsomhKpPqWB5QunWv2O137o",
+  "currentKey": {
+    "name": "aluo",
+    "publicKey": "S3hD2niGrxMK0e1L7UlEwhXa57I9I2nmcjEzXF_feo8",
+    "fingerprint": "sha256:o-kWmdLK5JsPBIkzNB0FNsomhKpPqWB5QunWv2O137o"
+  },
+  "retiredKeys": [],
+  "rotationSequence": 0,
+  "keyRevoked": false,
+  "revokedArtifacts": [],
+  "documents": {}
+}
