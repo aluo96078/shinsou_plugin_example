@@ -10,5 +10,31 @@
   "rotationSequence": 0,
   "keyRevoked": false,
   "revokedArtifacts": [],
-  "documents": {}
+  "documents": {
+    "repo.json": {
+      "sequence": 1,
+      "payloadSha256": "151ee277727d55f133bf2ececb98dc6ae2d6b424bf90859d0dde88142e7b4150"
+    },
+    "index.json": {
+      "sequence": 1,
+      "payloadSha256": "c69c9d67d8a1df5a1e861d4162c1aa6610e421490315adbe970645d3468f956a"
+    },
+    "sidecars/all.mangadex.json": {
+      "sequence": 1,
+      "payloadSha256": "11809c08a5c6ef334f65617937978551c17c1ed38e87cd138b01fb0ff4c384e2"
+    },
+    "sidecars/example.login.json": {
+      "sequence": 1,
+      "payloadSha256": "d9d641577baea809ebdbff12a397ca4779f15c1477f81957d441b41a30c6df1f"
+    },
+    "sidecars/example.dual.json": {
+      "sequence": 1,
+      "payloadSha256": "d2ee6b80ad405a61f32e76f2093b459759ae3674c3a2e69925d0b88e0190069d"
+    },
+    "publisher-revocations.json": {
+      "sequence": 1,
+      "payloadSha256": "a1e479918ecebdef27fcc2327c993dc55cf313f5c8e461dc3697d9a2f397c0d6",
+      "expiresAt": 1799290922
+    }
+  }
 }

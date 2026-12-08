@@ -1,0 +1,112 @@
+{
+  "format": "shinsou-signed-envelope-v1",
+  "algorithm": "Ed25519",
+  "keyFingerprint": "sha256:o-kWmdLK5JsPBIkzNB0FNsomhKpPqWB5QunWv2O137o",
+  "publicKey": "S3hD2niGrxMK0e1L7UlEwhXa57I9I2nmcjEzXF_feo8",
+  "payloadType": "plugin-sidecar",
+  "sequence": 1,
+  "payload": {
+    "format": "shinsou-extension-sidecar-v2",
+    "contractVersion": 2,
+    "packageId": "all.mangadex",
+    "name": "MangaDex",
+    "version": "1.2.4",
+    "versionCode": 7,
+    "contract": "shinsou",
+    "runtime": "legacy-shinsou-adapter-v2",
+    "lang": "all",
+    "nsfw": true,
+    "installable": true,
+    "artifact": {
+      "scriptUrl": "plugins/all.mangadex.js",
+      "sha256": "3ce24805c23a77cdcac21a712a7e4560f54d17ef554fd79e4b6840ea04331738",
+      "byteSize": 25930
+    },
+    "content": {
+      "contract": "extension-content-v2",
+      "contractVersion": 2,
+      "type": "manga",
+      "kinds": [
+        "IMAGE_SEQUENCE"
+      ]
+    },
+    "capabilities": [
+      "CATALOGUE",
+      "LATEST",
+      "BROWSE",
+      "METADATA",
+      "UNITS",
+      "CONTENT",
+      "SEARCH"
+    ],
+    "systemEvents": {
+      "protocol": "dev.shinsou.system",
+      "minVersion": 1,
+      "maxVersion": 1,
+      "required": [],
+      "optional": []
+    },
+    "requestedHostPermissions": [],
+    "runtimePermissions": [
+      "EXECUTE_SCRIPT",
+      "NETWORK"
+    ],
+    "sources": [
+      {
+        "sourceKey": {
+          "contractVersion": 2,
+          "packageId": "all.mangadex",
+          "sourceId": "2499283",
+          "legacyLongId": "2499283"
+        },
+        "sourceId": "2499283",
+        "name": "MangaDex",
+        "lang": "all",
+        "baseUrl": "https://mangadex.org",
+        "contentType": "manga",
+        "contentKinds": [
+          "IMAGE_SEQUENCE"
+        ],
+        "requestOrigins": [
+          "https://api.mangadex.org",
+          "https://mangadex.org"
+        ],
+        "credentialOrigins": [
+          "https://api.mangadex.org",
+          "https://mangadex.org"
+        ],
+        "contentOrigins": [
+          "https://api.mangadex.org",
+          "https://mangadex.org",
+          "https://uploads.mangadex.org"
+        ],
+        "browserSessionOrigins": [],
+        "contentHostSuffixes": [
+          "mangadex.network"
+        ],
+        "capabilities": [
+          "CATALOGUE",
+          "LATEST",
+          "BROWSE",
+          "METADATA",
+          "UNITS",
+          "CONTENT",
+          "SEARCH"
+        ],
+        "systemEvents": {
+          "protocol": "dev.shinsou.system",
+          "minVersion": 1,
+          "maxVersion": 1,
+          "required": [],
+          "optional": []
+        },
+        "requestedHostPermissions": [],
+        "runtimePermissions": [
+          "EXECUTE_SCRIPT",
+          "NETWORK"
+        ]
+      }
+    ]
+  },
+  "signature": "lw2R0CDN0zsBkpTSV24MIDFbLGkZEnsU9nsfWnTc940k4r9LMTyelG4EB_DoRqy50zM-a2ARu0JUcPp8AmDuBw"
+}

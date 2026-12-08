@@ -1,0 +1,17 @@
+{
+  "format": "shinsou-signed-envelope-v1",
+  "algorithm": "Ed25519",
+  "keyFingerprint": "sha256:o-kWmdLK5JsPBIkzNB0FNsomhKpPqWB5QunWv2O137o",
+  "publicKey": "S3hD2niGrxMK0e1L7UlEwhXa57I9I2nmcjEzXF_feo8",
+  "payloadType": "repository-meta",
+  "sequence": 1,
+  "payload": {
+    "meta": {
+      "name": "Shinsou Plugin Example",
+      "shortName": "SPE",
+      "website": "https://github.com/aluo96078/shinsou_plugin_example",
+      "signingKeyFingerprint": "sha256:o-kWmdLK5JsPBIkzNB0FNsomhKpPqWB5QunWv2O137o"
+    }
+  },
+  "signature": "FIl4ffjZgPMX-d9ttaVP7bQ02LmaxeIQ7WfUY4s9Bd7z0B1gnhvuZuHqsG7D3sl5dPtU2fRdocjYfaoFxJRLBA"
+}

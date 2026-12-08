@@ -1,0 +1,14 @@
+{
+  "format": "shinsou-signed-envelope-v1",
+  "algorithm": "Ed25519",
+  "keyFingerprint": "sha256:o-kWmdLK5JsPBIkzNB0FNsomhKpPqWB5QunWv2O137o",
+  "publicKey": "S3hD2niGrxMK0e1L7UlEwhXa57I9I2nmcjEzXF_feo8",
+  "payloadType": "publisher-revocations",
+  "sequence": 1,
+  "payload": {
+    "publisherId": "sha256:o-kWmdLK5JsPBIkzNB0FNsomhKpPqWB5QunWv2O137o",
+    "revokedArtifacts": [],
+    "expiresAt": 1799290922
+  },
+  "signature": "LVEEcOnaJ-ozPg1BiQBV8YGMeb0oPkurhusTaiXqt5MTaFU2uHyzepTOoOayC5B-Y94aj01X2uZ5Ygofy6SFAw"
+}
